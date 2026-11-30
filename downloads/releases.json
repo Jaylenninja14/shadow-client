@@ -3,6 +3,68 @@
     "assets": [
       {
         "name": "Ghost-Client-Mod-1.21.1.jar",
+        "size": 9896786,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Client-Mod-1.21.1.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.11.jar",
+        "size": 10027161,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Client-Mod-1.21.11.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.jar",
+        "size": 9896786,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Client-Mod-1.21.jar"
+      },
+      {
+        "name": "Ghost-Client-Portable.zip",
+        "size": 23499210,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Client-Portable.zip"
+      },
+      {
+        "name": "Ghost-Client-Setup.exe",
+        "size": 15094137,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Client-Setup.exe"
+      },
+      {
+        "name": "Ghost-Client.msi",
+        "size": 23891968,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Client.msi"
+      },
+      {
+        "name": "Ghost-Menu-1.21.1.jar",
+        "size": 9896786,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Menu-1.21.1.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.11.jar",
+        "size": 10027161,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Menu-1.21.11.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.jar",
+        "size": 9896786,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Ghost-Menu-1.21.jar"
+      },
+      {
+        "name": "Shadow-Client-Setup.exe",
+        "size": 15094137,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Shadow-Client-Setup.exe"
+      },
+      {
+        "name": "Shadow-Client.msi",
+        "size": 23891968,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.2/Shadow-Client.msi"
+      }
+    ],
+    "date": "2026-11-30T01:13:42Z",
+    "url": "https://github.com/Jaylenninja14/shadow-client/releases/tag/v0.8.2",
+    "version": "v0.8.2"
+  },
+  {
+    "assets": [
+      {
+        "name": "Ghost-Client-Mod-1.21.1.jar",
         "size": 9235380,
         "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.8.1/Ghost-Client-Mod-1.21.1.jar"
       },
