@@ -115,7 +115,7 @@
         <button class="tab on" role="tab" aria-selected="true" data-tab="0"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Mod Menu</button>
         <button class="tab" role="tab" aria-selected="false" data-tab="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Settings</button>
         <button class="tab" role="tab" aria-selected="false" data-tab="2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M6 8h4M6 11h2M15 14h3"/></svg>HUD Editor</button>
-        <button class="tab" role="tab" aria-selected="false" data-tab="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-7h6v7"/></svg>Title Screen</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M9 21v-7h6v7"/></svg>Main Menu</button>
         <button class="tab" role="tab" aria-selected="false" data-tab="4"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Host World</button>
       </div>
       <div class="stage">
@@ -124,14 +124,14 @@
           <button class="shot slide on" data-full="images/ingame-menu.png" tabindex="-1"><img src="images/ingame-menu.png" alt="The Right Shift mod menu with module cards"><span>Mod Menu</span></button>
           <button class="shot slide" data-full="images/ingame-settings.png" tabindex="-1"><img src="images/ingame-settings.png" alt="A module's settings page" loading="lazy"><span>Settings</span></button>
           <button class="shot slide" data-full="images/ingame-hud-editor.png" tabindex="-1"><img src="images/ingame-hud-editor.png" alt="The HUD editor with snapping guides" loading="lazy"><span>HUD Editor</span></button>
-          <button class="shot slide" data-full="images/ingame-title.png" tabindex="-1"><img src="images/ingame-title.png" alt="Ghost Client's title screen with Quickplay and your skin" loading="lazy"><span>Title Screen</span></button>
+          <button class="shot slide" data-full="images/ingame-title.png" tabindex="-1"><img src="images/ingame-title.png" alt="Ghost Client's main menu: you and your party in 3D, with Play, Wardrobe, Social, Stats and News" loading="lazy"><span>Main Menu</span></button>
           <button class="shot slide" data-full="images/ingame-hostworld.png" tabindex="-1"><img src="images/ingame-hostworld.png" alt="The Host World screen" loading="lazy"><span>Host World</span></button>
           <div class="stage-progress"></div>
         </div>
         <button class="stage-arrow" data-dir="1" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
       </div>
       <div class="stage-copy"><h3>One key, <b>every module</b></h3><p>Press <kbd>Right Shift</kbd> in game or on the title screen. Categories down the side, search at the top (just start typing), and a card for every module with its own on/off switch.</p></div>
-      <script type="application/json" class="stage-data">[{"a":"One key,","b":"every module","p":"Press \u003ckbd>Right Shift\u003c/kbd> in game or on the title screen. Categories down the side, search at the top (just start typing), and a card for every module with its own on/off switch."},{"a":"Make it","b":"yours","p":"Every module has its own page: sliders, switches, colour pickers with chroma and keybinds. Pick a theme and an accent colour, and the whole menu follows."},{"a":"Your HUD,","b":"your way","p":"Drag, snap and resize FPS, CPS, keystrokes, armor, potions, coordinates and the rest. They snap to the edges, the centre and each other."},{"a":"Straight","b":"into the game","p":"Quickplay lists your servers for one-click joins, and your skin stands on the right in 3D with Host World, Social and Cosmetics under it."},{"a":"Host a world","b":"in seconds","p":"Pick who can join, the game mode and difficulty, choose a world, and it opens to your friends through Ghost Relay as soon as it loads. No port forwarding, no extra mods."}]</script>
+      <script type="application/json" class="stage-data">[{"a":"One key,","b":"every module","p":"Press \u003ckbd>Right Shift\u003c/kbd> in game or on the title screen. Categories down the side, search at the top (just start typing), and a card for every module with its own on/off switch."},{"a":"Make it","b":"yours","p":"Every module has its own page: sliders, switches, colour pickers with chroma and keybinds. Pick a theme and an accent colour, and the whole menu follows."},{"a":"Your HUD,","b":"your way","p":"Drag, snap and resize FPS, CPS, keystrokes, armor, potions, coordinates and the rest. They snap to the edges, the centre and each other."},{"a":"Your party,","b":"in 3D","p":"You and your party stand in the main menu in 3D. Try on capes and wings in the Wardrobe, chat with your party, see your stats and what's new, then join your server with one Play button."},{"a":"Host a world","b":"in seconds","p":"Pick who can join, the game mode and difficulty, choose a world, and it opens to your friends through Ghost Relay as soon as it loads. No port forwarding, no extra mods."}]</script>
     </section>
 
     <!-- ============================================================ mods -->
@@ -304,6 +304,23 @@
       <span class="kicker">Changelog</span>
       <h2>What's <b>new</b></h2>
       <div class="changelog">
+        <article>
+          <h3>Ghost Client 0.8.3 <span>November 30, 2026</span></h3>
+          <ul>
+            <li><strong>First-time setup in game (Ghost Menu 3.3.0):</strong> the first time you open the game a few quick choices set you up: light or dark menus, the Ghost lobby or Minecraft's own menu, your HUD and Max FPS mode. Run it again any time from Customize your lobby.</li>
+            <li><strong>Tabs in the lobby:</strong> Play, Wardrobe, Social, Stats, News and Mods along the top of the main menu.</li>
+            <li><strong>Wardrobe:</strong> try on capes, wings, hats, the halo and the badge next to your name, and see them on yourself in the lobby straight away (on Minecraft 1.21.1 the lobby shows your cape; the rest shows in game).</li>
+            <li><strong>Social in the lobby:</strong> your party, party chat, follow the leader into servers, and your friends with Join and Invite.</li>
+            <li><strong>Stats:</strong> time played, kills, deaths, K/D, best streak, hits and totems popped, and the servers and worlds you play most. They stay on your PC.</li>
+            <li><strong>News in game:</strong> what's new in each Ghost Client release, right in the main menu.</li>
+            <li><strong>Max FPS mode:</strong> one switch for fast graphics, no clouds or shadows, shorter view distances and no smooth lighting. Turning it off puts your own settings back.</li>
+            <li><strong>HUD setups:</strong> PvP, Minimal or Clean in one click. Each makes its own profile, so the setup you had stays in Profiles.</li>
+            <li><strong>World backups:</strong> Profiles → Worlds and backups. Back up any Java world, and worlds you played are backed up by themselves when the game closes (the newest 3 are kept; change it in Settings → Minecraft). A restore adds the backup as a new world, so nothing is overwritten.</li>
+            <li><strong>Servers on Home:</strong> your servers with players online and ping, and a Play button that starts the game and joins.</li>
+            <li><strong>Mods that cost frames:</strong> Mods → Installed now points out mods that cost a lot of frames, like Essential, Replay Mod, Sound Physics and motion blur, with a Turn it off button. Fix all never turns them off for you.</li>
+          </ul>
+        </article>
+
         <article>
           <h3>Ghost Client 0.8.2 <span>November 30, 2026</span></h3>
           <ul>
