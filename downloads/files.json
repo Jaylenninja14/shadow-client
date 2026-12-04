@@ -1,21 +1,21 @@
 {
-  "version": "0.8.8",
+  "version": "0.8.9",
   "base": "https://github.com/Jaylenninja14/shadow-client/releases/latest/download/",
   "files": {
     "setup": {
       "name": "Ghost-Client-Setup.exe",
-      "size": 27211229,
-      "sha256": "0d44d164ce9f95ff41a959be9de8cfb47c8a94aecdd954fa3a6c12a3c1c5095b"
+      "size": 18335782,
+      "sha256": "5eb94ffd21a69e12e63028918b7bca1e13de91e42e39e8b0b3ff6cbdfa4ea549"
     },
     "msi": {
       "name": "Ghost-Client.msi",
-      "size": 70324224,
-      "sha256": "e09a047ef3574433b830302e66ff6a3e69a6f4a69a49533dec7420b301e6d9c0"
+      "size": 54833152,
+      "sha256": "225a6e4c4bb97c14791dc44de88d5ca8ad3c06c59cce33e22c925d9aa87bbc8f"
     },
     "portable": {
       "name": "Ghost-Client-Portable.zip",
-      "size": 69890885,
-      "sha256": "cb8a332451279aa773fd903aedbb49ae232193cd8a44dec7263d6960a670316d"
+      "size": 54407365,
+      "sha256": "58bead0d68b0e8458975d7072186538180ca47a8d7c89e32395ab95306d17bb4"
     }
   }
 }
