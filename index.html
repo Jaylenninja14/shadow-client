@@ -305,6 +305,26 @@
       <h2>What's <b>new</b></h2>
       <div class="changelog">
         <article>
+          <h3>Ghost Client 0.9.0 <span>December 5, 2026</span></h3>
+          <ul>
+            <li><strong>Share your skin with Ghost Friends:</strong> Ghost Client players see each other's skins on any server, also on offline-mode (&quot;cracked&quot;) servers that can't show skins. Microsoft accounts share their own Minecraft skin by themselves; offline accounts pick one in the launcher (Skins → Share with Ghost Friends) and wear it in game too. Turn it off in Ghost Menu → Ghost Capes → &quot;Share my skin&quot;, or stop sharing from the Skins page.</li>
+            <li><strong>Cracked players' skins:</strong> friends with offline Minecraft accounts show the skin they share, in worlds, in your party in the lobby and on their heads in Friends.</li>
+            <li><strong>Join a friend's world without setting up mods:</strong> when you join a world a friend shares (World Sharing / Host World), Ghost Client first checks which mods it needs. On the same Minecraft version and mod loader as the host, it gets the ones you're missing: from Modrinth when they're there (the very same file the host has), and, if you say yes, the rest from the host's game. Joining from inside the game, Minecraft then restarts once and joins the world by itself (a running game can't load new mods). On another version or loader it tells you which one the world is on instead. This works on every Minecraft version Ghost Menu runs on, with Fabric and Quilt.</li>
+            <li><strong>Join from the launcher, no restart:</strong> Join on a friend's shared world in the launcher's Friends panel puts the world's mods into the profile before Minecraft starts, so you go straight in. It starts a profile on that world's Minecraft version and loader, switching to one of your other profiles when the selected one doesn't match, or tells you which profile to make. Friends also see which version and loader your shared world is on (&quot;In a shared world (1.21.11 Fabric)&quot;).</li>
+            <li>Joining a server from the launcher with a brand-new profile no longer stops at Minecraft's first-start accessibility welcome; it goes straight to the server (the settings are still in Options → Accessibility).</li>
+            <li><strong>Your party's cosmetics in the lobby:</strong> party members' capes, wings and skins now load in the main menu, not only once you're in a world together.</li>
+            <li><strong>Quilt profiles run Ghost Client:</strong> new Quilt profiles get the newest Quilt Loader (0.30.2) instead of an old one that today's Fabric mods refuse to start with, so Ghost Menu, Fabric API and the built-in mods load on Quilt for 1.21.11, 1.21 and 1.21.1. A Quilt profile you made before can switch its loader version under Profiles → Edit.</li>
+            <li><strong>Ghost Client on Minecraft 1.21.9 and 1.21.10:</strong> Fabric profiles on these versions now get Ghost Menu (the lobby, mod menu, HUD, cosmetics, Ghost Friends) like 1.21.11 and 1.21.1. A few things that only exist in 1.21.11's options (cutout leaves, improved transparency, chunk fade-in, texture filtering) aren't there, and the block outline's thickness can't be changed on these versions. The one-file Ghost Client mod for other launchers comes for 1.21.9 and 1.21.10 too.</li>
+            <li><strong>Ghost Client on Minecraft 1.21.6, 1.21.7 and 1.21.8:</strong> Fabric profiles on these versions get Ghost Menu as well, with the same few gaps as 1.21.9 and 1.21.10. Chat Heads, Invert Mouse X and Cursor Changes aren't on these versions, because Minecraft added what they need in 1.21.9. The one-file Ghost Client mod comes for 1.21.6, 1.21.7 and 1.21.8 too.</li>
+            <li><strong>Ghost Client on Minecraft 1.21.5:</strong> Fabric profiles on 1.21.5 get Ghost Menu as well. Beyond what 1.21.6 to 1.21.8 leave out, 1.21.5 has no Music Frequency, Now Playing toast, Cloud Range or menu sounds options (Minecraft added them in 1.21.6), and the pause menu offers a server's links instead of its own pause-menu pages. The one-file Ghost Client mod comes for 1.21.5 too.</li>
+            <li><strong>Ghost Client on Minecraft 1.21.4, 1.21.3 and 1.21.2:</strong> Fabric profiles on these versions get Ghost Menu too, with the same gaps as 1.21.5. The one-file Ghost Client mod comes for them as well.</li>
+            <li>New 1.21.2 and 1.21.3 profiles no longer stop at startup: the Ixeris performance mod's builds for those versions crash the game, so the launcher leaves it out there.</li>
+            <li>Ghost Menu 3.7.1 for Minecraft 1.21.11, 1.21.10, 1.21.9, 1.21.8, 1.21.7, 1.21.6, 1.21.5, 1.21.4, 1.21.3, 1.21.2, 1.21.1 and 1.21.</li>
+            <li><strong>Elytra Indicator:</strong> included for Fabric profiles on Minecraft 1.21.11 and shown in the in-game Mod Menu.</li>
+          </ul>
+        </article>
+
+        <article>
           <h3>Ghost Client 0.8.9 <span>December 4, 2026</span></h3>
           <ul>
             <li>Ghost Relay shared worlds now accept friends joining with offline Minecraft accounts.</li>
