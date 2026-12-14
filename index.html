@@ -305,6 +305,13 @@
       <h2>What's <b>new</b></h2>
       <div class="changelog">
         <article>
+          <h3>Ghost Client 0.9.6 <span>December 14, 2026</span></h3>
+          <ul>
+            <li><strong>&quot;HTTP 416 Range Not Satisfiable&quot; when updating:</strong> if your PC shut down or Ghost Client closed while an update was downloading, every later try stopped with this message. The half-finished download was left at full size, so Ghost Client asked GitHub for the bytes after the end of the file. Now Ghost Client throws a download like that away and starts again, both for updates and for big game and mod files. If you're stuck on this message with an older version, the 0.9.6 update downloads under a new file name, so clicking Update works again.</li>
+          </ul>
+        </article>
+
+        <article>
           <h3>Ghost Client 0.9.5 <span>December 13, 2026</span></h3>
           <ul>
             <li><strong>Shadow Bot talks in voice chat:</strong> with Simple Voice Chat on the server, the bot hears you. Say &quot;follow me&quot;, &quot;fight me&quot;, &quot;stop&quot;, &quot;come here&quot; or &quot;pull my pearl&quot; and it does it. It answers out loud in a natural voice (Bryce, or Joe, or the Windows voice; pick it in the bot's menu), and in fights it calls things out: a totem popped, a smash landed, a shield broken, low health, GG at the end. Hearing and the voice both run on your PC, nothing is sent anywhere. Bot profiles get Simple Voice Chat added by themselves. The voice downloads once (about 90 MB) the first time it's switched on.</li>

@@ -4,6 +4,248 @@
       {
         "name": "Ghost-Client-Mod-1.20.3.jar",
         "size": 11063557,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.20.3.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.20.4.jar",
+        "size": 11170355,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.20.4.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.20.5.jar",
+        "size": 11181986,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.20.5.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.20.6.jar",
+        "size": 11229392,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.20.6.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.1.jar",
+        "size": 11265661,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.1.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.10.jar",
+        "size": 11350957,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.10.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.11.jar",
+        "size": 11474306,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.11.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.2.jar",
+        "size": 11287426,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.2.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.3.jar",
+        "size": 11366747,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.3.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.4.jar",
+        "size": 11132136,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.4.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.5.jar",
+        "size": 11232347,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.5.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.6.jar",
+        "size": 11190280,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.6.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.7.jar",
+        "size": 11192894,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.7.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.8.jar",
+        "size": 11250242,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.8.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.9.jar",
+        "size": 11265439,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.9.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-1.21.jar",
+        "size": 11265661,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-1.21.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-26.1.1.jar",
+        "size": 11393427,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-26.1.1.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-26.1.2.jar",
+        "size": 11393427,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-26.1.2.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-26.1.jar",
+        "size": 11393427,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-26.1.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-26.2.jar",
+        "size": 11566773,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-26.2.jar"
+      },
+      {
+        "name": "Ghost-Client-Mod-26.3.jar",
+        "size": 10825816,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Mod-26.3.jar"
+      },
+      {
+        "name": "Ghost-Client-Portable.zip",
+        "size": 124509368,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Portable.zip"
+      },
+      {
+        "name": "Ghost-Client-Setup.exe",
+        "size": 117159632,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client-Setup.exe"
+      },
+      {
+        "name": "Ghost-Client.msi",
+        "size": 124997632,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Client.msi"
+      },
+      {
+        "name": "Ghost-Menu-1.20.3.jar",
+        "size": 11063557,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.20.3.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.20.4.jar",
+        "size": 11170355,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.20.4.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.20.5.jar",
+        "size": 11181986,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.20.5.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.20.6.jar",
+        "size": 11229392,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.20.6.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.1.jar",
+        "size": 11265661,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.1.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.10.jar",
+        "size": 11350957,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.10.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.11.jar",
+        "size": 11474306,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.11.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.2.jar",
+        "size": 11287426,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.2.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.3.jar",
+        "size": 11366747,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.3.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.4.jar",
+        "size": 11132136,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.4.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.5.jar",
+        "size": 11232347,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.5.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.6.jar",
+        "size": 11190280,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.6.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.7.jar",
+        "size": 11192894,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.7.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.8.jar",
+        "size": 11250242,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.8.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.9.jar",
+        "size": 11265439,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.9.jar"
+      },
+      {
+        "name": "Ghost-Menu-1.21.jar",
+        "size": 11265661,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-1.21.jar"
+      },
+      {
+        "name": "Ghost-Menu-26.1.1.jar",
+        "size": 11393427,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-26.1.1.jar"
+      },
+      {
+        "name": "Ghost-Menu-26.1.2.jar",
+        "size": 11393427,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-26.1.2.jar"
+      },
+      {
+        "name": "Ghost-Menu-26.1.jar",
+        "size": 11393427,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-26.1.jar"
+      },
+      {
+        "name": "Ghost-Menu-26.2.jar",
+        "size": 11566773,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-26.2.jar"
+      },
+      {
+        "name": "Ghost-Menu-26.3.jar",
+        "size": 10825816,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Ghost-Menu-26.3.jar"
+      },
+      {
+        "name": "Shadow-Client-Setup.exe",
+        "size": 117159632,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Shadow-Client-Setup.exe"
+      },
+      {
+        "name": "Shadow-Client.msi",
+        "size": 124997632,
+        "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.6/Shadow-Client.msi"
+      }
+    ],
+    "date": "2026-12-14T19:48:11Z",
+    "url": "https://github.com/Jaylenninja14/shadow-client/releases/tag/v0.9.6",
+    "version": "v0.9.6"
+  },
+  {
+    "assets": [
+      {
+        "name": "Ghost-Client-Mod-1.20.3.jar",
+        "size": 11063557,
         "url": "https://github.com/Jaylenninja14/shadow-client/releases/download/v0.9.5/Ghost-Client-Mod-1.20.3.jar"
       },
       {
